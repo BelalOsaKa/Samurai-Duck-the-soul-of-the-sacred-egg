@@ -1,0 +1,37 @@
+[gd_scene load_steps=2 format=3 uid="uid://b0ixqetnwv7qj"]
+
+[ext_resource type="PackedScene" uid="uid://b22e6ddp7p5dr" path="res://assets/models/duck.glb" id="1_ql0qm"]
+
+[node name="duck" instance=ExtResource("1_ql0qm")]
+
+[node name="Skeleton3D" parent="metarig" index="0"]
+bones/0/rotation = Quaternion(0.8058289, -0.039330326, -0.060891338, 0.58769476)
+bones/1/rotation = Quaternion(-0.28137428, 0.068275735, 0.02435378, 0.95685625)
+bones/2/rotation = Quaternion(-0.1270373, -0.024688547, 0.08482598, 0.9879558)
+bones/3/rotation = Quaternion(-0.45505744, -2.4158544e-09, -8.16595e-08, 0.8904621)
+bones/4/rotation = Quaternion(-0.10345313, 2.9526205e-07, -7.118122e-08, 0.99463433)
+bones/5/rotation = Quaternion(0.0060090213, -0.00093907304, -0.051698215, 0.9986443)
+bones/6/rotation = Quaternion(-0.025573902, -3.8777324e-09, -9.069329e-10, 0.99967295)
+bones/7/position = Vector3(0.17984125, 0.046901584, 0.11628437)
+bones/7/rotation = Quaternion(-0.20518705, 0.57137334, 0.5605263, 0.56324154)
+bones/8/rotation = Quaternion(-0.043675836, 0.6538037, -0.06951875, 0.752197)
+bones/9/rotation = Quaternion(0.18785864, -0.23747694, -0.045740366, 0.9519568)
+bones/11/position = Vector3(-0.21107312, -0.030690398, -0.19914483)
+bones/11/rotation = Quaternion(-0.4466573, 0.7927238, 0.38289434, -0.15961877)
+bones/12/rotation = Quaternion(0.09141165, -0.7507878, 0.19928052, 0.6230962)
+bones/13/rotation = Quaternion(0.11961004, 0.28484067, 0.076348834, 0.9480138)
+bones/14/rotation = Quaternion(0.24355677, 0.22268546, 0.33126462, 0.8839429)
+bones/15/rotation = Quaternion(8.6472646e-08, 0.77883387, 0.6272303, -6.031141e-08)
+bones/16/rotation = Quaternion(4.4673374e-08, 0.7788339, 0.62723035, -5.808514e-08)
+bones/17/rotation = Quaternion(0.44775003, 0.7344805, -0.41585624, -0.29516426)
+bones/19/rotation = Quaternion(0.78113604, 0.048213124, -0.05413106, 0.6201385)
+bones/20/rotation = Quaternion(0.22924334, -3.741147e-08, 5.486462e-08, 0.9733692)
+bones/24/rotation = Quaternion(0.15050147, 0.072163, -0.0068651745, 0.9859487)
+bones/25/rotation = Quaternion(0.39932564, -9.769681e-08, -1.8595687e-09, 0.91680926)
+bones/28/rotation = Quaternion(-0.6797058, 0.6797058, -0.19493695, -0.19493516)
+
+[node name="forearm_R" parent="metarig/Skeleton3D" index="0"]
+transform = Transform3D(-0.87688017, -0.09746443, 0.4707251, 0.36595663, 0.49960452, 0.78516126, -0.31170034, 0.86075544, -0.40242246, -0.39350346, 0.81168157, 0.24484012)
+
+[node name="uploads_files_2912556_Katana" parent="metarig/Skeleton3D/forearm_R" index="0"]
+transform = Transform3D(0.009048713, -0.00800702, 0.005346747, -0.008441552, -0.0030690394, 0.009690247, -0.0046303924, -0.010052231, -0.0072174286, 0.29756805, 0.2121432, 0.4305759)

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ck6plmpnh6bl3"
+path="res://.godot/imported/FOOTSTEPS ON GRASS SOUND.mp3-756b6c07defb2229e9f25fac861c9c27.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/FOOTSTEPS ON GRASS SOUND.mp3"
+dest_files=["res://.godot/imported/FOOTSTEPS ON GRASS SOUND.mp3-756b6c07defb2229e9f25fac861c9c27.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

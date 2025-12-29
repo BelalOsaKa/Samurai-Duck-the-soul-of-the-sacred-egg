@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dyose8njktmvx"
+path="res://.godot/imported/heavy attack.mp3-3710d40e94aeecff445ec0ce7bcbd0d2.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/heavy attack.mp3"
+dest_files=["res://.godot/imported/heavy attack.mp3-3710d40e94aeecff445ec0ce7bcbd0d2.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

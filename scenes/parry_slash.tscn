@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3 uid="uid://dud5dk3tkicv2"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_kis16"]
+emission_shape_offset = Vector3(0, 0, 1)
+spread = 120.0
+initial_velocity_min = 5.7
+initial_velocity_max = 5.7
+scale_over_velocity_min = 0.19999999
+scale_over_velocity_max = 0.19999999
+color = Color(1, 0.95468724, 0.7977378, 1)
+
+[node name="GPUParticles3D" type="GPUParticles3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.709023, 0)
+emitting = false
+amount = 12
+lifetime = 0.15000000000000002
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_kis16")

@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3 uid="uid://70kl46pqxm4p"]
+
+[ext_resource type="Texture2D" uid="uid://1mr0vo30jasn" path="res://assets/UI/PNG/buttonLong_grey.png" id="1_mmln7"]
+
+[node name="statbar" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="backbar" type="TextureProgressBar" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture_under = ExtResource("1_mmln7")
+texture_progress = ExtResource("1_mmln7")
+
+[node name="frontbar" type="TextureProgressBar" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0

@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://ffioj38oos4x"]
+
+[ext_resource type="AudioStream" uid="uid://kmnytvtnr8du" path="res://assets/audio/main level.mp3" id="1_36nv2"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer"]
+stream = ExtResource("1_36nv2")
+autoplay = true
