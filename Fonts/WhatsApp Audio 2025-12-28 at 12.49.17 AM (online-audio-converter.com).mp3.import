@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b5xa6c20cmkrv"
+path="res://.godot/imported/WhatsApp Audio 2025-12-28 at 12.49.17 AM (online-audio-converter.com).mp3-a134794de91976d6f90c55b1940a3fda.mp3str"
+
+[deps]
+
+source_file="res://assets/Fonts/WhatsApp Audio 2025-12-28 at 12.49.17 AM (online-audio-converter.com).mp3"
+dest_files=["res://.godot/imported/WhatsApp Audio 2025-12-28 at 12.49.17 AM (online-audio-converter.com).mp3-a134794de91976d6f90c55b1940a3fda.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
